@@ -147,6 +147,7 @@ The AI feature helps managers:
 B.Tech Graduate | Information Technology
 
 GitHub: https://github.com/Rimjhim6
+<img width="589" height="305" alt="Screenshot 2026-12-09 134012" src="https://github.com/user-attachments/assets/e570d21b-0f69-4fe7-9f6b-7a5fab845745" />
 
 ---
 
