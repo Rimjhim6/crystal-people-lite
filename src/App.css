@@ -806,6 +806,158 @@ form button:hover {
   margin-left: 0;
   margin-right: 0;
   box-sizing: border-box;
+<<<<<<< HEAD
+=======
+}
+
+/* Submit Monthly Review alignment */
+
+/* Sidebar stays fixed on the full page */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 225px;
+  min-width: 225px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  z-index: 100;
+}
+
+/* Keep logout at the bottom of sidebar */
+.logout-btn {
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+/* Dashboard content scrolls separately */
+.dashboard-main {
+  margin-left: 225px;
+  width: calc(100% - 225px);
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+
+/* Full-screen width review and AI boxes */
+
+.review-card,
+.ai-section {
+  width: 100%;
+  max-width: none;
+  margin-left: 0;
+  margin-right: 0;
+  box-sizing: border-box;
+}
+
+/* Full available dashboard content width */
+.dashboard-main {
+  width: calc(100% - 225px);
+  padding: 27px 32px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .review-card,
+  .ai-section {
+    width: 100%;
+  }
+
+  .dashboard-main {
+    width: 100%;
+    padding: 18px 14px;
+  }
+}
+
+
+
+/* Align all review form fields to the left */
+
+.review-card form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  width: 100%;
+}
+
+.review-card form label,
+.review-card .rating-group,
+.review-card form select,
+.review-card form textarea {
+  text-align: left;
+  align-self: flex-start;
+  width: 100%;
+}
+
+.review-card form label {
+  display: block;
+  margin-bottom: 7px;
+}
+
+.review-card .rating-group {
+  margin-top: 17px;
+}
+
+.review-card .rating-buttons {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.review-card .submit-review {
+  align-self: flex-start;
+}
+/* Equal spacing across the entire page */
+/* Main page scrollbar on the right side */
+
+html {
+  overflow-y: scroll;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.dashboard {
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+}
+
+.dashboard-main {
+  min-height: 100vh;
+  height: auto;
+  overflow: visible;
+}
+
+/* Custom scrollbar */
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f0f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #aaa2d5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6554d9;
+>>>>>>> 0de4668bff70f38c67a8e89b2a290c33b11e2ce1
 }
 
 /* Submit Monthly Review alignment */

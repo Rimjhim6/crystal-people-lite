@@ -14,3 +14,140 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Crystal People Lite 💎
+
+An AI-powered Employee Performance Management System that helps managers evaluate employee performance, identify strengths and weaknesses, and generate actionable improvement suggestions.
+
+## 🚀 Features
+
+- **Manager Dashboard:** View and manage employee performance.
+- **Employee Dashboard:** View individual performance and feedback.
+- **Performance Tracking:** Evaluate employees based on quality, attendance, teamwork, and other parameters.
+- **AI-Powered Analysis:** Uses Google Gemini AI to analyse monthly employee performance.
+- **Strength Identification:** Highlights employee strengths and achievements.
+- **Improvement Suggestions:** Generates practical recommendations for future performance.
+- **Supabase Integration:** Stores and manages application data.
+
+## 🛠️ Technologies Used
+
+**Frontend:**
+- React.js
+- JavaScript
+- CSS
+- Vite
+
+**Backend:**
+- Node.js
+- Express.js
+
+**Database and Services:**
+- Supabase
+
+**AI Integration:**
+- Google Gemini API
+
+## 📂 Project Structure
+
+```text
+crystal-people-lite/
+├── public/
+├── server/
+│   ├── server.js
+│   └── package.json
+├── src/
+│   ├── assets/
+│   ├── lib/
+│   ├── pages/
+│   │   ├── EmployeeDashboard.jsx
+│   │   └── ManagerDashboard.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+├── package.json
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Rimjhim6/crystal-people-lite.git
+cd crystal-people-lite
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd server
+npm install
+```
+
+### 4. Configure environment variables
+
+Create a `.env` file inside the server folder and add your credentials:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+```
+
+Add any other environment variables required by your application.
+
+Configure the frontend Supabase credentials according to your existing application setup.
+
+**Important:** Never upload your `.env` file or expose your API keys publicly.
+
+### 5. Start the backend
+
+From the server directory:
+
+```bash
+npm run dev
+```
+
+### 6. Start the frontend
+
+Open another terminal in the project root:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite in your browser.
+
+## 🤖 AI-Powered Performance Analysis
+
+Crystal People Lite integrates Google Gemini AI to analyse employee performance data.
+
+The AI feature helps managers:
+
+- Identify employee strengths.
+- Highlight areas requiring improvement.
+- Analyse monthly performance.
+- Generate actionable recommendations.
+- Support better performance management decisions.
+
+## 🔐 Security
+
+- API keys are stored in environment variables.
+- Environment files are excluded using `.gitignore`.
+- Supabase is used for database and application services.
+
+## 👩‍💻 Developer
+
+**Rimjhim Kumari**
+
+B.Tech Graduate | Information Technology
+
+GitHub: https://github.com/Rimjhim6
+
+---
+
+⭐ If you find this project interesting, consider giving it a star!
