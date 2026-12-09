@@ -11,8 +11,8 @@ const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = [
   "http://localhost:5173",
-  process.env.https://crystal-people-lite-production.up.railway.app
-].filter(Boolean);
+  "https://crystal-people-lite-production.up.railway.app"
+];
 
 app.use(cors({
   origin: allowedOrigins
@@ -21,7 +21,7 @@ app.use(cors({
 app.use(express.json());
 
 if (!process.env.GEMINI_API_KEY) {
-  console.error("GEMINI_API_KEY is missing from .env");
+  console.error("GEMINI_API_KEY is missing");
   process.exit(1);
 }
 
@@ -29,14 +29,12 @@ const ai = new GoogleGenAI({
   apiKey: process.env.GEMINI_API_KEY
 });
 
-// Test backend
 app.get("/", (req, res) => {
   res.json({
     message: "Crystal People AI Backend is running!"
   });
 });
 
-// AI Performance Analysis
 app.post("/api/ai/analyze", async (req, res) => {
   try {
     const { employeeName, reviews } = req.body;
@@ -56,9 +54,7 @@ app.post("/api/ai/analyze", async (req, res) => {
     const validReviews = reviews.every(review =>
       [review.output_quality, review.attendance, review.teamwork]
         .every(score =>
-          Number.isInteger(score) &&
-          score >= 1 &&
-          score <= 5
+          Number.isInteger(score) && score >= 1 && score <= 5
         )
     );
 
@@ -100,9 +96,10 @@ app.post("/api/ai/analyze", async (req, res) => {
     `;
 
     const response = await ai.models.generateContent({
-  model: "gemini-3.5-flash-lite",
-  contents: prompt
-});
+      model: "gemini-2.5-flash",
+      contents: prompt
+    });
+
     res.json({
       success: true,
       employeeName,
@@ -119,9 +116,6 @@ app.post("/api/ai/analyze", async (req, res) => {
   }
 });
 
-// Start server
-
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
 });
-
