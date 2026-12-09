@@ -806,8 +806,6 @@ form button:hover {
   margin-left: 0;
   margin-right: 0;
   box-sizing: border-box;
-<<<<<<< HEAD
-=======
 }
 
 /* Submit Monthly Review alignment */
@@ -957,7 +955,6 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #6554d9;
->>>>>>> 0de4668bff70f38c67a8e89b2a290c33b11e2ce1
 }
 
 /* Submit Monthly Review alignment */
