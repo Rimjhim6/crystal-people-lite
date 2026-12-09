@@ -115,9 +115,8 @@ app.post("/api/ai/analyze", async (req, res) => {
 });
 
 // Start server
+
 app.listen(PORT, () => {
-  console.log(
-    `Crystal People AI server running on port ${PORT}`
-  );
+  console.log(`Server running on port ${PORT}`);
 });
 
