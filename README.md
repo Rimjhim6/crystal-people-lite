@@ -16,6 +16,29 @@ The React Compiler is not enabled on this template because of its impact on dev 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 # Crystal People Lite 💎
 
+## Demo Login Credentials
+
+Use the following credentials to access the application:
+
+| Role | Email | Password |
+|---|---|---|
+| Manager | `manager@crystal.com` | `manager123` |
+| Employee | `employee@crystal.com` | `employee123` |
+
+### How to Log In
+
+1. Open the Crystal People Lite application.
+2. Enter the email address and password.
+3. Click **Sign In**.
+4. The Manager account opens the Manager Dashboard.
+5. The Employee account opens the Employee Dashboard.
+
+**Important:** The employee email must match an employee record in the Supabase `employees` table to display the correct employee information.
+
+**Demo Note:** These are demonstration credentials for the assignment. The current login uses hardcoded frontend checks and is not production-level authentication. A secure authentication system should be implemented before real-world use.
+
+
+
 An AI-powered Employee Performance Management System that helps managers evaluate employee performance, identify strengths and weaknesses, and generate actionable improvement suggestions.
 
 ## 🚀 Features
