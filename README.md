@@ -8,7 +8,7 @@ Use the following credentials to access the application:
 | Role | Email | Password |
 |---|---|---|
 | Manager | `manager@crystal.com` | `manager123` |
-| Employee | `employee@crystal.com` | `employee123` |
+| Employee | `rohan@crystal.com` | `employee123` |
 
 ### How to Log In
 
